@@ -1,0 +1,1 @@
+"Document 1: Python is a programming language." 

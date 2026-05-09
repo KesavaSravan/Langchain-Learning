@@ -7,8 +7,13 @@ Welcome to my LangChain learning repository! This project is a collection of scr
 The learning path is organized into sequential modules:
 
 - **`01_basics/`**: Getting started with LangChain and connecting to the Groq API.
-- **`02_prompt/`**: Deep dive into Prompt Engineering, including Message objects, Prompt Templates, and Few-Shot Prompting.
+- **`02_prompt & message/`**: Deep dive into Prompt Engineering, including Message objects, Prompt Templates, and Few-Shot Prompting.
 - **`03_chains & LCEL/`**: Learning how to chain components together using the LangChain Expression Language (LCEL) and output parsers.
+- **`04_memory & conversation history/`**: Implementing chat memory to allow LLMs to remember past interactions and context in a conversation.
+- **`05_document_loaders & text_splitters/`**: Ingesting documents from various sources and splitting text into manageable chunks for processing.
+- **`06_embeddings & vector databases/`**: Generating numerical representations of text and storing/retrieving them efficiently for semantic search.
+- **`07_RAG (Retrieval-Augmented Generation)/`**: Building Retrieval-Augmented Generation systems to query and converse with external data sources.
+- **`Projects/`**: End-to-end projects demonstrating real-world applications of LangChain concepts.
 
 ## 🚀 Getting Started
 
@@ -29,4 +34,3 @@ LangChain is a framework for developing applications powered by language models.
 Groq provides ultra-fast inference for open-source models like Llama 3. It allows for rapid prototyping and incredibly responsive applications.
 
 Happy Learning!
-Adding more modules...

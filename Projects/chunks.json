@@ -1,0 +1,137 @@
+[
+  {
+    "content": "LangChain is a framework for developing applications powered by language models.\nIt enables applications that are context-aware and can reason.\nLangChain provides tools for loading data, processing it, and building chains.",
+    "metadata": {
+      "source": "sample.txt",
+      "chunk_index": 1,
+      "total_chunks": 1,
+      "file_type": "txt"
+    }
+  },
+  {
+    "content": "LangChain Tutorial - Page 1\nWhat is LangChain?\nLangChain is a framework for developing applications\npowered by language models.",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "anonymous",
+      "creationdate": "2026-05-08T14:18:34+05:00",
+      "author": "anonymous",
+      "keywords": "",
+      "moddate": "2026-05-08T14:18:34+05:00",
+      "subject": "unspecified",
+      "title": "untitled",
+      "trapped": "/False",
+      "source": "sample.pdf",
+      "total_pages": 2,
+      "page": 0,
+      "page_label": "1",
+      "chunk_index": 1,
+      "total_chunks": 2,
+      "file_type": "pdf"
+    }
+  },
+  {
+    "content": "LangChain Tutorial - Page 2\nKey Features:\n- Document Loaders\n- Text Splitters\n- Vector Stores",
+    "metadata": {
+      "producer": "ReportLab PDF Library - (opensource)",
+      "creator": "anonymous",
+      "creationdate": "2026-05-08T14:18:34+05:00",
+      "author": "anonymous",
+      "keywords": "",
+      "moddate": "2026-05-08T14:18:34+05:00",
+      "subject": "unspecified",
+      "title": "untitled",
+      "trapped": "/False",
+      "source": "sample.pdf",
+      "total_pages": 2,
+      "page": 1,
+      "page_label": "2",
+      "chunk_index": 2,
+      "total_chunks": 2,
+      "file_type": "pdf"
+    }
+  },
+  {
+    "content": "LangChain overview - Docs by LangChainSkip to main contentJoin us May 13th & May 14th at Interrupt, the Agent Conference by LangChain. Buy tickets >Docs by LangChain home pageOpen sourceSearch...⌘KAsk AIGitHubTry LangSmithTry LangSmithSearch...NavigationLangChain overviewDeep AgentsLangChainLangGraphIntegrationsLearnReferenceContributePythonOverviewGet startedInstallQuickstartChangelogPhilosophyCore componentsAgentsModelsMessagesToolsShort-term memoryStreamingStructured outputMiddlewareOverviewPrebuilt middlewareCustom middlewareFrontendOverviewPatternsIntegrationsAdvanced usageGuardrailsRuntimeContext engineeringModel Context Protocol (MCP)Human-in-the-loopMulti-agentRetrievalLong-term memoryAgent developmentLangSmith StudioTestAgent Chat UIDeploy with LangSmithDeploymentObservabilityOn this page Create an agent Core benefitsLangChain overviewCopy pageLangChain is an open source framework with a prebuilt agent architecture and integrations for any model or tool—so you can build agents",
+    "metadata": {
+      "source": "https://python.langchain.com/docs/introduction/",
+      "title": "LangChain overview - Docs by LangChain",
+      "description": "LangChain is an open source framework with a prebuilt agent architecture and integrations for any model or tool—so you can build agents that adapt as fast as the ecosystem evolves",
+      "language": "en",
+      "chunk_index": 1,
+      "total_chunks": 7,
+      "file_type": "url"
+    }
+  },
+  {
+    "content": "with a prebuilt agent architecture and integrations for any model or tool—so you can build agents that adapt as fast as the ecosystem evolvesCopy pageDocumentation IndexFetch the complete documentation index at: https://docs.langchain.com/llms.txtUse this file to discover all available pages before exploring further.Build completely custom agents and applications powered by LLMs in under 10 lines of code, with integrations for OpenAI, Anthropic, Google, and more.",
+    "metadata": {
+      "source": "https://python.langchain.com/docs/introduction/",
+      "title": "LangChain overview - Docs by LangChain",
+      "description": "LangChain is an open source framework with a prebuilt agent architecture and integrations for any model or tool—so you can build agents that adapt as fast as the ecosystem evolves",
+      "language": "en",
+      "chunk_index": 2,
+      "total_chunks": 7,
+      "file_type": "url"
+    }
+  },
+  {
+    "content": "LangChain provides a prebuilt agent architecture and model integrations to help you get started quickly and seamlessly incorporate LLMs into your agents and applications.\nLangChain vs. LangGraph vs. Deep AgentsStart with Deep Agents for a “batteries-included” agent with features like automatic context compression, a virtual filesystem, and subagent-spawning. Deep Agents are built on LangChain agents which you can also use LangChain directly.Use LangGraph, our low-level orchestration framework, for advanced needs combining deterministic and agentic workflows.Use LangSmith to trace, debug, and evaluate agents built with any of these frameworks. Follow the tracing quickstart to get set up.\n​ Create an agent\nOpenAIGoogle GeminiClaude (Anthropic)OpenRouterFireworksBasetenOllamaAzureAWS BedrockHuggingFace# pip install -qU langchain \"langchain[openai]\"\nfrom langchain.agents import create_agent",
+    "metadata": {
+      "source": "https://python.langchain.com/docs/introduction/",
+      "title": "LangChain overview - Docs by LangChain",
+      "description": "LangChain is an open source framework with a prebuilt agent architecture and integrations for any model or tool—so you can build agents that adapt as fast as the ecosystem evolves",
+      "language": "en",
+      "chunk_index": 3,
+      "total_chunks": 7,
+      "file_type": "url"
+    }
+  },
+  {
+    "content": "def get_weather(city: str) -> str:\n    \"\"\"Get weather for a given city.\"\"\"\n    return f\"It's always sunny in {city}!\"\n\nagent = create_agent(\n    model=\"openai:gpt-5.4\",\n    tools=[get_weather],\n    system_prompt=\"You are a helpful assistant\",\n)\n\nresult = agent.invoke(\n    {\"messages\": [{\"role\": \"user\", \"content\": \"What's the weather in San Francisco?\"}]}\n)\nprint(result[\"messages\"][-1].content_blocks)",
+    "metadata": {
+      "source": "https://python.langchain.com/docs/introduction/",
+      "title": "LangChain overview - Docs by LangChain",
+      "description": "LangChain is an open source framework with a prebuilt agent architecture and integrations for any model or tool—so you can build agents that adapt as fast as the ecosystem evolves",
+      "language": "en",
+      "chunk_index": 4,
+      "total_chunks": 7,
+      "file_type": "url"
+    }
+  },
+  {
+    "content": "See the Installation instructions and Quickstart guide to get started building your own agents and applications with LangChain.\nUse LangSmith to trace requests, debug agent behavior, and evaluate outputs. Set LANGSMITH_TRACING=true and your API key to get started.\n​ Core benefits",
+    "metadata": {
+      "source": "https://python.langchain.com/docs/introduction/",
+      "title": "LangChain overview - Docs by LangChain",
+      "description": "LangChain is an open source framework with a prebuilt agent architecture and integrations for any model or tool—so you can build agents that adapt as fast as the ecosystem evolves",
+      "language": "en",
+      "chunk_index": 5,
+      "total_chunks": 7,
+      "file_type": "url"
+    }
+  },
+  {
+    "content": "​ Core benefits\nStandard model interfaceDifferent providers have unique APIs for interacting with models, including the format of responses. LangChain standardizes how you interact with models so that you can seamlessly swap providers and avoid lock-in.Learn moreEasy to use, highly flexible agentLangChain’s agent abstraction is designed to be easy to get started with, letting you build a simple agent in under 10 lines of code. But it also provides enough flexibility to allow you to do all the context engineering your heart desires.Learn moreBuilt on top of LangGraphLangChain’s agents are built on top of LangGraph. This allows us to take advantage of LangGraph’s durable execution, human-in-the-loop support, persistence, and more.Learn moreDebug with LangSmithGain deep visibility into complex agent behavior with visualization tools that trace execution paths, capture state transitions, and provide detailed runtime metrics.Learn more",
+    "metadata": {
+      "source": "https://python.langchain.com/docs/introduction/",
+      "title": "LangChain overview - Docs by LangChain",
+      "description": "LangChain is an open source framework with a prebuilt agent architecture and integrations for any model or tool—so you can build agents that adapt as fast as the ecosystem evolves",
+      "language": "en",
+      "chunk_index": 6,
+      "total_chunks": 7,
+      "file_type": "url"
+    }
+  },
+  {
+    "content": "Connect these docs to Claude, VSCode, and more via MCP for real-time answers.Edit this page on GitHub or file an issue.Was this page helpful?YesNoInstall LangChainNext⌘IDocs by LangChain home pagegithubxlinkedinyoutubeResourcesForumChangelogLangChain AcademyContact SalesCompanyHomeTrust CenterCareersBloggithubxlinkedinyoutube",
+    "metadata": {
+      "source": "https://python.langchain.com/docs/introduction/",
+      "title": "LangChain overview - Docs by LangChain",
+      "description": "LangChain is an open source framework with a prebuilt agent architecture and integrations for any model or tool—so you can build agents that adapt as fast as the ecosystem evolves",
+      "language": "en",
+      "chunk_index": 7,
+      "total_chunks": 7,
+      "file_type": "url"
+    }
+  }
+]
