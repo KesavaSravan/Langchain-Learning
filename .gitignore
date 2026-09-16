@@ -29,3 +29,5 @@ Thumbs.db
 # LangChain specific
 *.log
 langsmith.log
+*.db
+ecommerce.db

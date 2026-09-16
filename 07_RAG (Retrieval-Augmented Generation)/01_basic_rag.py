@@ -5,6 +5,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnablePassthrough
 from langchain_core.documents import Document
+import os
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -59,7 +60,7 @@ retriever = vectorstore.as_retriever(
 # Step 5: Create LLM
 print("🤖 Step 5: Initializing LLM...")
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
     temperature=0.3
 )
 

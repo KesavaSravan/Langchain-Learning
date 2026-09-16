@@ -1,10 +1,11 @@
 from langchain_groq import ChatGroq
 from langchain_core.prompts import FewShotPromptTemplate, PromptTemplate
+import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
-llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0.0)
+llm = ChatGroq(model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"), temperature=0.0)
 
 # Define examples
 examples = [

@@ -1,4 +1,5 @@
 from langchain_groq import ChatGroq
+import os
 from dotenv import load_dotenv
 import time
 
@@ -14,7 +15,7 @@ for temp in [0.0, 0.5, 1.0]:
     print('='*60)
     
     llm = ChatGroq(
-        model="llama-3.3-70b-versatile",
+        model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
         temperature=temp
     )
     

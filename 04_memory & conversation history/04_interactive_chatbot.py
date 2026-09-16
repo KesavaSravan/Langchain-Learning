@@ -2,13 +2,14 @@ from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.messages import HumanMessage, AIMessage
 from langchain_core.output_parsers import StrOutputParser
+import os
 from dotenv import load_dotenv
 from rich.console import Console
 
 load_dotenv()
 console = Console()
 
-llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0.7)
+llm = ChatGroq(model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"), temperature=0.7)
 
 # Create prompt
 prompt = ChatPromptTemplate.from_messages([

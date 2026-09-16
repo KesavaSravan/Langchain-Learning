@@ -5,6 +5,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
+import os
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -24,7 +25,7 @@ embeddings = HuggingFaceEmbeddings(
 vectorstore = Chroma.from_documents(chunks, embeddings)
 
 # Setup QA
-llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0.3)
+llm = ChatGroq(model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"), temperature=0.3)
 
 prompt = ChatPromptTemplate.from_template("""
 Answer based on the context. Include the page number in your answer.

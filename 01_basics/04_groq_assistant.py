@@ -1,4 +1,5 @@
 from langchain_groq import ChatGroq
+import os
 from dotenv import load_dotenv
 from rich import print as rprint
 from rich.console import Console
@@ -8,7 +9,7 @@ console = Console()
 
 # Initialize Groq
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
     temperature=0.7,
 )
 

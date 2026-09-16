@@ -6,6 +6,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnablePassthrough
 from langchain_community.document_loaders import TextLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
+import os
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -52,7 +53,7 @@ print("   Retriever configured")
 # Step 6: Create LLM
 print("\n🤖 Step 6: Initializing LLM...")
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
     temperature=0.3  # Lower temp for factual answers
 )
 print("   LLM ready")

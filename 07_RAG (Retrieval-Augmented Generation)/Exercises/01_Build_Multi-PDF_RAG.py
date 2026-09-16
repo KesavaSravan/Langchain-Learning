@@ -5,6 +5,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
+import os
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -35,7 +36,7 @@ def create_multi_pdf_rag(pdf_files):
     vectorstore = Chroma.from_documents(all_chunks, embeddings)
     
     # Setup RAG
-    llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0.3)
+    llm = ChatGroq(model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"), temperature=0.3)
     
     prompt = ChatPromptTemplate.from_template("""
 Answer based on context. Cite the source PDF and page number.

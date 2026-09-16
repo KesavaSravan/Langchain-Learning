@@ -1,4 +1,5 @@
 from langchain_groq import ChatGroq
+import os
 from dotenv import load_dotenv
 import time
 
@@ -24,7 +25,7 @@ print("🔬 Comparing Groq Models\n")
 
 # Test different models
 models = [
-    "llama-3.3-70b-versatile",
+    os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
     "llama-3.1-8b-instant",
 ]
 

@@ -15,7 +15,7 @@ print("🚀 Testing Groq with Llama 3.3 70B...\n")
 
 # Initialize Groq LLM
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",  # The exact model you mentioned!
+    model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),  # The exact model you mentioned!
     temperature=0.7,
     # Groq is SO fast, you'll be amazed!
 )

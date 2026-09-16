@@ -18,7 +18,7 @@ console = Console()
 
 # Initialize LLM
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
     temperature=0.7
 )
 
